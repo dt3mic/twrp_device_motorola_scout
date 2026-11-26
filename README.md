@@ -1,46 +1,28 @@
-# TWRP device tree for Motorola Edge 50 Neo (vienna)
+# TWRP device tree for Motorola Edge 60 Fusion (scout)
 
-Official released on August 29 2024
-
-# Maintainers
-- [TeamWin Recovery Project](https://github.com/TeamWin) - developer manifest
-- [OrangeFox Recovery Project](https://gitlab.com/OrangeFox) - developer manifest
-- [Cloud](https://github.com/ChimpanziCloud) - Device owner and developer
-
-# Motorola Edge 50 Neo
-<p align="left" width="100%">
-<img width="33%" src="https://github.com/ChimpanziCloud/Images/blob/main/Moto-Edge-50-Neo.png"> 
-</p>
-
-
-
+[!](https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-60-fusion.jpg)
 
 # Device Specifications
 
 | Basic                        | Spec Sheet                                                                    |
 | ---------------------------: | :-----------------------------------------------------------------------------|
-| Chipset                      | Mediatek Dimensity 7300 (MT6878)                                              |
-| CPU                          | Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)                       |
+| Chipset                      | Mediatek Dimensity 7300 (MT6878b)                                             |
+| CPU                          | Octa-core (4x 2.5 GHz Cortex-A78 and 4x 2.0 GHz Cortex-A55)                   |
 | GPU                          | Mali-G615 MC2                                                                 |
 | Memory                       | 8/12 GB RAM (LPDDR4X)                                                         |
-| Shipped OS                   | Android 14                                                                    |
-| Storage                      | 256/512 GB (UFS 2.2)                                                          |
-| SIM                          | dual Nano-SIM, eSIM                                                           |
+| Shipped OS                   | Android 15                                                                    |
+| Storage                      | 128/256/512 GB (UFS 2.2)                                                      |
+| SIM                          | 1 Nano-SIM + eSIM                                                             |
 | MicroSD                      | No                                                                            |
-| Battery                      | 4310mAh Li-ion (non-removable), 68W fast charge                               |
-| Dimensions                   | 154.1 x 71.2 x 8.1 mm                                                         |
-| Display                      | 6.4" 2400x1080 pixels, 20:9 ratio, 120Hz (~460 ppi)                           |
-| Rear Camera 1                | 50 MP, f/1.8 OIS                                                              |
-| Rear Camera 2                | 10 MP, f/2.0 (telephoto)                                                      |
-| Rear Camera 3                | 13 MP, f/2.2, (macro)                                                         |
-| Front Camera                 | 32 MP, f/2.4                                                                  |
+| Battery                      | 5500mAh Li-ion (non-removable), 68W fast charge                               |
+| Dimensions                   | 161.2 x 73.08 x 8.25 mm                                                       |
+| Display                      | 6.67" 2712x1220 pixels, 20:9 ratio, 120Hz (446 PPI)                           |
+| Rear Camera 1                | 50 MP, f/1.88 OIS                                                             |
+| Rear Camera 2                | 13 MP, f/2.2, (macro)                                                         |
+| Front Camera                 | 32 MP, f/2.2                                                                  |
 | Fingerprint                  | under display, optical                                                        |
-| Sensors                      | accelerometer, gyroscope, light sensor, proximity sensor, compass             |
+| Sensors                      | accelerometer, gyroscope, light sensor, proximity sensor, compass, SAR sensor |
 | Extras                       | Dual speakers, NFC, HDR10+ support, Always on Display                         |
-
-
-
-
 
 # Checks
 Blocking checks
@@ -99,11 +81,11 @@ cd ~/OrangeFox_sync/sync/
 **Cloning the device tree**
 ```bash
 cd ~/fox_14.1
-git clone https://github.com/ChimpanziCloud/android_device_motorola_vienna.git -b stable device/motorola/vienna
+git clone https://github.com/dt3mic/twrp_device_motorola_scout -b twrp-14.1 device/motorola/scout
 ```
 **Build**
 ```bash
-build/envsetup.sh; lunch twrp_vienna-ap2a-eng && mka adbd vendorbootimage
+build/envsetup.sh; lunch twrp_scout-ap2a-eng && mka adbd vendorbootimage
 ```
 ## To Build with TeamWin manifest (Not Reccomended/Broken)
 **Clone manifest twrp-12.1**
@@ -121,7 +103,7 @@ repo sync
 **Cloning the device tree**
 ```bash
 cd ~/twrp_12.1
-git clone https://github.com/ChimpanziCloud/android_device_motorola_vienna.git -b stable device/motorola/vienna
+git clone https://github.com/dt3mic/twrp_device_motorola_scout -b twrp-14.1 device/motorola/scout
 ```
 **Build**
 ```bash

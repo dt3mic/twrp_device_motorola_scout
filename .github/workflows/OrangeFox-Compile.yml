@@ -15,27 +15,26 @@ on:
         default: '14.1'
         type: choice
         options:
-        - 12.1
         - 14.1
       DEVICE_TREE:
         description: 'OrangeFox Device Tree'
         required: true
-        default: 'https://github.com/ChimpanziCloud/android_device_motorola_vienna.git'
+        default: 'https://github.com/dt3mic/twrp_device_motorola_scout.git'
       DEVICE_TREE_BRANCH:
         description: 'OrangeFox Device Tree Branch'
         required: true
-        default: 'fox_14.1'
+        default: 'twrp-14.1'
         type: choice
         options:
-        - fox_14.1
+        - twrp-14.1
       DEVICE_PATH:
         description: 'Specify your Device Path'
         required: true
-        default: 'device/motorola/vienna'
+        default: 'device/motorola/scout'
       DEVICE_NAME:
         description: 'Specify your Device Codename'
         required: true
-        default: 'vienna'
+        default: 'scout'
       RELEASE_TYPE:
         description: 'Specify your Release Type'
         required: true

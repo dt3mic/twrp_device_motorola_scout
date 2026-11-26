@@ -1,7 +1,7 @@
 # ========================================
 # Build Rules
 # ========================================
-DEVICE_PATH := device/motorola/vienna
+DEVICE_PATH := device/motorola/scout
 ALLOW_MISSING_DEPENDENCIES := true
 BUILD_BROKEN_DUP_RULES := true
 BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
@@ -28,7 +28,7 @@ TW_LOAD_VENDOR_MODULES := "goodix_gt96x_u_mmi.ko goodix_brl_u_mmi.ko touchscreen
 # ========================================
 # Variables (Device-Specific)
 # ========================================
-TARGET_OTA_ASSERT_DEVICE := vienna
+TARGET_OTA_ASSERT_DEVICE := scout
 PRODUCT_PLATFORM := mt6878
 TARGET_BOARD_PLATFORM := $(PRODUCT_PLATFORM)
 TARGET_BOARD_PLATFORM_GPU := mali-g615mc2
@@ -193,7 +193,7 @@ TW_THEME := portrait_hdpi
 TW_EXTRA_LANGUAGES := true
 
 # Custom device version
-TW_DEVICE_VERSION := v0.1.0 | cloud
+TW_DEVICE_VERSION := scout (@dt3mic)
 
 # Toybox instead of Busybox
 TW_USE_TOOLBOX := true

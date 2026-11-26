@@ -1,8 +1,8 @@
 # ========================================
 # Variables
 # ========================================
-LOCAL_PATH := device/motorola/vienna
-DEVICE_PATH := device/motorola/vienna
+LOCAL_PATH := device/motorola/scout
+DEVICE_PATH := device/motorola/scout
 
 # Dynamic partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
@@ -85,17 +85,17 @@ PRODUCT_PACKAGES += \
 
 ifeq ($(FOX_VARIANT),a_14)
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,device/motorola/vienna/per_version_modules/stock_14,$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules)
+    $(call find-copy-subdir-files,*,device/motorola/scout/per_version_modules/stock_14,$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules)
 endif
 
 ifeq ($(FOX_VARIANT),a_15)
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,device/motorola/vienna/per_version_modules/stock_15,$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules)
+    $(call find-copy-subdir-files,*,device/motorola/scout/per_version_modules/stock_15,$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules)
 endif
 
 ifeq ($(FOX_VARIANT),a_16)
 PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,device/motorola/vienna/per_version_modules/stock_16,$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules)
+    $(call find-copy-subdir-files,*,device/motorola/scout/per_version_modules/stock_16,$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/modules)
 endif
 
 # To fix bootloop due to missing files
