@@ -1,6 +1,6 @@
 # TWRP device tree for Motorola Edge 60 Fusion (scout)
 
-[!](https://fdn2.gsmarena.com/vv/bigpic/motorola-edge-60-fusion.jpg)
+<img width="160" height="212" alt="image" src="https://github.com/user-attachments/assets/f74504cf-3435-4d33-b9d4-b96b1195f2b3" />
 
 # Device Specifications
 
