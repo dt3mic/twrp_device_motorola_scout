@@ -9,5 +9,5 @@ PRODUCT_MAKEFILES := \
 # ========================================
 COMMON_LUNCH_CHOICES := \
     twrp_scout-user \
-    twrp_scour-userdebug \
+    twrp_scout-userdebug \
     twrp_scout-eng
