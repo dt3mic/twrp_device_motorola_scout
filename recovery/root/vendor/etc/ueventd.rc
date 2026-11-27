@@ -147,7 +147,7 @@
 /sys/devices/system/cpu/cpu* cpufreq/sugov_ext/up_rate_limit_us 0664 system system
 
 # add the read write right of ttyUSB*
-/dev/bus/usb/*     	  0660   root       usb
+/dev/bus/usb/*            0660   root       usb
 /dev/ttyUSB0              0660   radio      radio
 /dev/ttyUSB1              0660   radio      radio
 /dev/ttyUSB2              0660   radio      radio
@@ -264,6 +264,9 @@
 
 # Anc fingerprint device
 /dev/jiiov_fp             0660   system     system
+
+# Goodix fingerprint device
+/dev/goodix_fp             0660   system     system
 
 #dynamic sensor
 /dev/hidraw*   0660 system system

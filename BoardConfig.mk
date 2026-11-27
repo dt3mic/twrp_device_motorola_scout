@@ -23,7 +23,7 @@ ENABLE_SCHEDBOOST := true
 # ========================================
 # Touch Screen Modules
 # ========================================
-TW_LOAD_VENDOR_MODULES := "goodix_gt96x_u_mmi.ko goodix_brl_u_mmi.ko touchscreen_u_mmi.ko flashlight.ko flashlights-ocp81373.ko lm3644.ko fs3001.ko"
+TW_LOAD_VENDOR_MODULES := "eswin_riv_u_mmi.ko focaltech_touch_v3_u_mmi.ko goodix_brl_u_mmi.ko touchscreen_u_mmi.ko flashlight.ko sgm37864.ko lm3644.ko"
 
 # ========================================
 # Variables (Device-Specific)
@@ -63,10 +63,10 @@ BOARD_HEADER_SIZE := 2128
 BOARD_FLASH_BLOCK_SIZE := 262144
 TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilt/dtb
 BOARD_DTB_SIZE := $(stat -L -c %s $(TARGET_PREBUILT_DTB))
-BOARD_DTB_OFFSET := 0x07c88000
-BOARD_RAMDISK_OFFSET := 0x26f08000
-BOARD_TAGS_OFFSET := 0x07c88000
-BOARD_KERNEL_BASE := 0x3fff8000
+BOARD_DTB_OFFSET := 0x47c80000
+BOARD_RAMDISK_OFFSET := 0x66f00000
+BOARD_TAGS_OFFSET := 0x47c80000
+BOARD_KERNEL_BASE := 0x40000000
 BOARD_KERNEL_OFFSET := 0x00008000
 BOARD_VENDOR_BOOTIMAGE_PARTITION_SIZE := 67108864
 
@@ -107,10 +107,10 @@ PRODUCT_FULL_TREBLE := true
 # ========================================
 # Partitions Config
 # ========================================
-BOARD_SUPER_PARTITION_SIZE := 23085449216
-BOARD_SUPER_PARTITION_GROUPS := motorola_dynamic_partitions
-BOARD_MOTOROLA_DYNAMIC_PARTITIONS_SIZE := 23081254912
-BOARD_MOTOROLA_DYNAMIC_PARTITIONS_PARTITION_LIST := system system_ext product vendor vendor_dlkm system_dlkm odm
+BOARD_SUPER_PARTITION_SIZE := 14495514624
+BOARD_SUPER_PARTITION_GROUPS := main
+BOARD_MOTOROLA_DYNAMIC_PARTITIONS_SIZE := 14493417472
+BOARD_MOTOROLA_DYNAMIC_PARTITIONS_PARTITION_LIST := system system_ext product vendor vendor_dlkm system_dlkm
 
 BOARD_PARTITION_LIST := $(call to-upper, $(BOARD_MOTOROLA_DYNAMIC_PARTITIONS_PARTITION_LIST))
 $(foreach p, $(BOARD_PARTITION_LIST), $(eval BOARD_$(p)IMAGE_FILE_SYSTEM_TYPE := erofs))
@@ -163,10 +163,9 @@ BOARD_AVB_VENDOR_BOOT_ROLLBACK_INDEX_LOCATION := 1
 # Display / UI
 # ========================================
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
-TW_MAX_BRIGHTNESS := 3075
+TW_MAX_BRIGHTNESS := 16181
 TW_DEFAULT_BRIGHTNESS := 1020
-TW_FRAMERATE := 90
-TW_NO_CPU_TEMP := true
+TW_FRAMERATE := 120
 
 # ========================================
 # TWRP Tools & Features Config
@@ -192,7 +191,7 @@ TW_THEME := portrait_hdpi
 # Extra languages support
 TW_EXTRA_LANGUAGES := true
 
-# Custom device version
+# Maintainer credits
 TW_DEVICE_VERSION := scout (@dt3mic)
 
 # Toybox instead of Busybox

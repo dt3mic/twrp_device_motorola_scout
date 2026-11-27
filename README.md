@@ -107,7 +107,7 @@ git clone https://github.com/dt3mic/twrp_device_motorola_scout -b twrp-14.1 devi
 ```
 **Build**
 ```bash
-export ALLOW_MISSING_DEPENDENCIES=true; . build/envsetup.sh; lunch twrp_vienna-eng
+export ALLOW_MISSING_DEPENDENCIES=true; . build/envsetup.sh; lunch twrp_scout-eng
 mka vendorbootimage
 ```
 ## Common Fixes

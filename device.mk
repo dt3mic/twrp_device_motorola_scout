@@ -11,6 +11,8 @@ PRODUCT_USE_DYNAMIC_PARTITIONS := true
 ENABLE_VIRTUAL_AB := true
 
 # Device software versions at launch
+# For some reason this is set to 34 in the vendor's build .prop even though
+# the motorola edge 60 fusion shipped with API 35.
 PRODUCT_TARGET_VNDK_VERSION := 34
 BOARD_SHIPPING_API_LEVEL := 34
 PRODUCT_SHIPPING_API_LEVEL := 34
