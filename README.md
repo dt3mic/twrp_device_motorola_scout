@@ -13,7 +13,7 @@
 | Shipped OS                   | Android 15                                                                    |
 | Storage                      | 128/256/512 GB (UFS 2.2)                                                      |
 | SIM                          | 1 Nano-SIM + eSIM                                                             |
-| MicroSD                      | No                                                                            |
+| MicroSD                      | Yes                                                                           |
 | Battery                      | 5500mAh Li-ion (non-removable), 68W fast charge                               |
 | Dimensions                   | 161.2 x 73.08 x 8.25 mm                                                       |
 | Display                      | 6.67" 2712x1220 pixels, 20:9 ratio, 120Hz (446 PPI)                           |
