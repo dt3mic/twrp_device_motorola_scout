@@ -172,6 +172,9 @@ TW_FRAMERATE := 120
 # ========================================
 SIZE_REDUCTION_PLACEHOLDER := true # Local Placeholder
 
+# Fix build error related to libtar (known bug with twrp-14.1)
+NEED_AIDL_NDK_PLATFORM_BACKEND := true
+
 # Exclude default init.recovery.usb.rc from build
 TW_EXCLUDE_DEFAULT_USB_INIT := true
 
